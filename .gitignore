@@ -44,5 +44,7 @@ Thumbs.db
 
 .env
 
+src/app/data
+
 environment.development.ts
 environment.ts
